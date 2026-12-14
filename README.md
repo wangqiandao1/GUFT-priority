@@ -22,3 +22,22 @@
 ## Academia 作品 ID 顺序说明
 
 Academia 主页 independent.academia.edu/WANGSONGBIN 共8条，作品ID递增即上传顺序，最早一批：GUFT 166094841、几何统一场论中的黎曼猜想 166096721、The Riemann Hypothesis in GUFT 166097363；其后 171739320、175723519、175724363、180087986、180340680。Academia 不公开确切上传日期，ID顺序与 Zenodo 时间戳互证先后。
+
+## 重要已发表论文（2026-12-15 增补，中英双版）
+
+### 贝尔不等式 / 双零锥 / 终极理论 / 霍尔迪奇 / 十一维截断
+
+- `贝尔不等式的几何超越.pdf` / `Bell-Inequality-Geometric-Transcendence.pdf`
+- `双零锥创生.pdf` / `Double-Zero-Cone-Creation.pdf`
+- `终极理论的破晓.pdf` / `The-Dawn-of-the-Ultimate-Theory.pdf`
+- `算子几何与霍尔迪奇定律的拓扑破缺.pdf` / `Operator-Geometry-and-Holditch-Topological-Breaking.pdf`
+- `十一维时空极限的截断证明.pdf` / `The-Generalized-Wang-Number-and-Zero-Cone-Truncation.pdf`
+
+### 难题论文
+
+- 哥德尔：`终结哥德尔不完备定理.pdf` / `Ending-Godels-Incompleteness-Theorems.pdf`
+- 黑洞信息悖论：`黑洞信息悖论几何解决-2.0.pdf` / `黑洞信息悖论几何解决-2.0-EN.pdf`
+- 卡拉比-丘：`卡拉比-丘流形的辛几何解剖-严谨版.pdf` / `Symplectic-Dissection-of-the-Calabi-Yau-Manifold.pdf`
+- 卡瓦列里：`卡瓦列里原理与截断原理.pdf` / `Cavalieris-Principle-and-the-Truncation-Principle.pdf`
+
+本仓库现含 21 篇 PDF（原三篇黎曼/优先权论文 + 本次增补 18 个中英双版文件）及本 README。

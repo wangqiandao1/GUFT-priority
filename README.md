@@ -1,2 +1,24 @@
-# GUFT-priority
-GUFT / Riemann Hypothesis priority papers (Nov 2026) — 优先权论文存档
+# GUFT Priority — Truncation Method, Riemann Hypothesis
+
+作者：Songbin Wang（王颂斌）
+
+## 三篇论文
+
+1. 《截断方法优先权》Priority of the Truncation Method over Arithmetic Tensor Geometry，Zenodo DOI 10.5281/zenodo.25213411，发表 2026-12-15。文件：`截断方法优先权完整论文.pdf`
+2. 《黎曼猜想的三种方法证明》Three Methods for the Riemann Hypothesis，Zenodo DOI 10.5281/zenodo.25213806，发表 2026-12-15。文件：`黎曼猜想三种方法证明.pdf`
+3. 《广义黎曼猜想的算子几何证明》An Operator-Geometric Proof of the Generalized Riemann Hypothesis，Zenodo DOI 10.5281/zenodo.25206223，发表 2026-12-15。文件：`广义黎曼猜想的算子几何证明.pdf`
+
+## 在先发表时间线
+
+- 2026-04-29：GUFT 总空间原稿与黎曼猜想原稿写作日期（文件封面与元数据同日；后扩至190卷）。
+- 2026-11-03：GUFT 奠基发表，Zenodo DOI 10.5281/zenodo.23900224。
+- 2026-11-07：黎曼猜想辛几何版发表，Zenodo DOI 10.5281/zenodo.24030162（稿件封面 2026-09-18）。
+- 2026-11-11：算子简并版黎曼证明。
+- 2026-11-13：算子几何发表。
+- 2026-12-12：OpenAI 公布算术张量几何广义黎曼手稿。
+
+结论：截断方法与黎曼证明发表在先，请求优先权审查。
+
+## Academia 作品 ID 顺序说明
+
+Academia 主页 independent.academia.edu/WANGSONGBIN 共8条，作品ID递增即上传顺序，最早一批：GUFT 166094841、几何统一场论中的黎曼猜想 166096721、The Riemann Hypothesis in GUFT 166097363；其后 171739320、175723519、175724363、180087986、180340680。Academia 不公开确切上传日期，ID顺序与 Zenodo 时间戳互证先后。

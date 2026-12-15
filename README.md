@@ -61,3 +61,11 @@ GUFT 奠基 2026-11-03，DOI 10.5281/zenodo.23900224。
 - `Geometric Unified Field Theory (GUFT)Emergence of Spacetime, Mass, and Life from Symplectic Geometric Rigidity.pdf`
 
 本仓库现含 30 篇 PDF 及本 README，共 31 个文件。
+
+### 维度几何 2.0（中英）与算子几何 1.0
+
+- `维度几何 2.0：代数公理、零锥坍缩与王数的严格推导.pdf` / `Dimensional Geometry 2.0  Algebraic Axioms, Zero-Cone Collapse, and the Rigorous Derivation of Wang’s Number.pdf`
+- `算子几何1.0版.pdf`
+
+本仓库现含 33 篇 PDF 及本 README，共 34 个文件。
+

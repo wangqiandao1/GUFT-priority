@@ -52,3 +52,12 @@ Academia 主页 independent.academia.edu/WANGSONGBIN 共8条，作品ID递增即
 - 极值图论 Mantel/Turán：`极值图论的辛几何重构：Mantel 定理与 Turán 定理的纯代数证明.pdf`
 
 本仓库现含 28 篇 PDF 及本 README，共 29 个文件。
+
+### GUFT 奠基论文（中英双版）
+
+GUFT 奠基 2026-11-03，DOI 10.5281/zenodo.23900224。
+
+- `几何统一场论 从辛几何刚性到时空、质量与生命的涌现.pdf`
+- `Geometric Unified Field Theory (GUFT)Emergence of Spacetime, Mass, and Life from Symplectic Geometric Rigidity.pdf`
+
+本仓库现含 30 篇 PDF 及本 README，共 31 个文件。

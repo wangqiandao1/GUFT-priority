@@ -75,3 +75,12 @@ GUFT 奠基 2026-11-03，DOI 10.5281/zenodo.23900224。
 - - `截断与涌现_现代哲学写法版.pdf`
  
   - 本仓库现含 35 篇 PDF 及本 README，共 36 个文件。
+
+
+### 算子几何三恒等式基础（中英双版）
+
+DOI 10.5281/zenodo.25218380
+
+`算子几何三恒等式基础.pdf` / `Three-Identity-Foundation-of-Operator-Geometry.pdf`
+
+本仓库现含 37 篇 PDF 及本 README，共 38 个文件。

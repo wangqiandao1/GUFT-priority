@@ -84,3 +84,12 @@ DOI 10.5281/zenodo.25218380
 `算子几何三恒等式基础.pdf` / `Three-Identity-Foundation-of-Operator-Geometry.pdf`
 
 本仓库现含 37 篇 PDF 及本 README，共 38 个文件。
+
+
+### 三恒等式与黎曼猜想（改名版，中英双版）
+
+DOI 10.5281/zenodo.25218463
+
+`三恒等式与黎曼猜想.pdf` / `Three-Identities-and-the-Riemann-Hypothesis.pdf`
+
+本仓库现含 39 篇 PDF 及本 README，共 40 个文件。

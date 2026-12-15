@@ -41,3 +41,14 @@ Academia 主页 independent.academia.edu/WANGSONGBIN 共8条，作品ID递增即
 - 卡瓦列里：`卡瓦列里原理与截断原理.pdf` / `Cavalieris-Principle-and-the-Truncation-Principle.pdf`
 
 本仓库现含 21 篇 PDF（原三篇黎曼/优先权论文 + 本次增补 18 个中英双版文件）及本 README。
+
+### 难题论文（续，2026-12-15）
+
+- 杨-米尔斯：`Existence and Mass Gap of Yang–Mills Theory A Projection Geometric Proof.pdf`
+- Caccetta-Häggkvist 图论：`A Pure Mathematical Proof of the Caccetta-Häggkvist Conjecture Topological Folding Based on Gromov’s Non-Squeezing Theorem and Symplectic Capacity.pdf`
+- 十大图论命题（中英）：`基于王颂斌确定性切比雪夫定理的十大图论命题统一证明.pdf` / `Unified Proofs of Ten Graph Theory Propositions Based on Songbin Wang’s Deterministic Chebyshev Theorem.pdf`
+- 哥德巴赫/厄多斯/四色：`王颂斌零锥实数存在性定理：从代数截断普适性原理到哥德巴赫、厄多斯与四色定理的统一证明.pdf`
+- 希尔伯特第六问题：`The Geometric Bridge from Micro to Macro  A Complete Solution to Hilbert’s Sixth Problem via Symplectic Grid.pdf`
+- 极值图论 Mantel/Turán：`极值图论的辛几何重构：Mantel 定理与 Turán 定理的纯代数证明.pdf`
+
+本仓库现含 28 篇 PDF 及本 README，共 29 个文件。

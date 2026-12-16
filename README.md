@@ -101,3 +101,9 @@ DOI 10.5281/zenodo.25218463
 - 《广义黎曼猜想的算子几何证明》Operator-Geometric Proof of the Generalized Riemann Hypothesis，v3 完整版，Zenodo DOI 10.5281/zenodo.25226338。文件：`广义黎曼猜想的算子几何证明.pdf` / `Operator-Geometric-Proof-of-Generalized-Riemann-Hypothesis.pdf`
 
 本次上传四份 v3 完整版 PDF，其中《广义黎曼猜想的算子几何证明.pdf》为同名覆盖更新，净增 3 个文件。本仓库现含 42 篇 PDF 及本 README，共 43 个文件。
+
+### 算术张量几何与代数截断方法评估（2026-12-16，修正版）
+
+- 《算术张量几何与代数截断方法：截断为零的完成度、严密性与绕道证据分级评估》，Zenodo DOI 10.5281/zenodo.25266418。文件：`算术张量几何与代数截断方法：截断为零的完成度、严密性与绕道证据分级评估.pdf`
+
+本仓库现含 43 篇 PDF 及本 README，共 44 个文件。
